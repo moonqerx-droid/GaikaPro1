@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/alarmFragment">
+
+    <fragment
+        android:id="@+id/alarmFragment"
+        android:name="com.gaika.pro.ui.alarm.AlarmFragment"
+        android:label="@string/tab_alarm" />
+
+    <fragment
+        android:id="@+id/remindersHostFragment"
+        android:name="com.gaika.pro.ui.reminders.RemindersHostFragment"
+        android:label="@string/tab_reminders" />
+
+    <fragment
+        android:id="@+id/journalFragment"
+        android:name="com.gaika.pro.ui.journal.JournalFragment"
+        android:label="@string/tab_journal" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.gaika.pro.ui.profile.ProfileFragment"
+        android:label="@string/tab_profile" />
+
+</navigation>

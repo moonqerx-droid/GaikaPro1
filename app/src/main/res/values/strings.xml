@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Гайка Про</string>
+    <string name="math_placeholder">12 + 8 = ?</string>
+
+    <string name="tab_alarm">Будильник</string>
+    <string name="tab_reminders">Напоминания</string>
+
+    <string name="reminders_overview">Выбери тип: простой список, дело к дате или ежедневная привычка</string>
+
+    <string name="section_checklist">Список</string>
+    <string name="section_checklist_hint">Быстрые дела без жёсткого времени — просто отметь галочкой. Можно поставить разовое напоминание.</string>
+
+    <string name="section_scheduled">К дате</string>
+    <string name="section_scheduled_hint">Важное дело с точным дедлайном. Будильник за 5 минут. Не успел — антипрокрастинация.</string>
+
+    <string name="section_habits">Каждый день</string>
+    <string name="section_habits_hint">Повторяется ежедневно: вода, зарядка, спорт. Напоминания по расписанию.</string>
+
+    <string name="add_habit">Добавить привычку</string>
+    <string name="delete">Удалить</string>
+    <string name="todo_hint">Купить молоко, позвонить маме…</string>
+    <string name="add_with_reminder">С напоминанием</string>
+    <string name="add_without_reminder">Только в список</string>
+    <string name="dialog_add_checklist_title">Добавить в список</string>
+    <string name="dialog_add_checklist_message">«Только в список» — без будильника.\n«С напоминанием» — разовый будильник в выбранное время.</string>
+    <string name="dialog_add_scheduled_title">Дело с дедлайном</string>
+    <string name="dialog_add_scheduled_message">Укажи дату и время. Будильник сработает за 5 минут до дедлайна.</string>
+    <string name="dialog_add_habit_title">Ежедневная привычка</string>
+    <string name="deadline_label">Дедлайн: %s</string>
+    <string name="class_starts_label">Начало пары: %s</string>
+    <string name="reminder_label">Напоминание: %s</string>
+
+    <string name="schedule_card_title">Расписание УУНиТ (демо)</string>
+    <string name="schedule_card_hint">Пары на эту неделю подставляются автоматически во вкладку «К дате». Напоминание за 15 минут до начала.</string>
+    <string name="schedule_status_loaded">На этой неделе загружено пар: %d. Открой вкладку «К дате».</string>
+    <string name="schedule_refresh">Обновить расписание</string>
+    <string name="schedule_imported_toast">Добавлено %d пар. Смотри вкладку «К дате».</string>
+
+    <string name="today_short">Сегодня</string>
+    <string name="prev_week">Предыдущая неделя</string>
+    <string name="next_week">Следующая неделя</string>
+    <string name="go_to_today">Сегодня</string>
+    <string name="no_tasks_for_day">На этот день дел нет</string>
+    <string name="pick_date_time">Выбрать дату и время</string>
+
+    <string name="tab_journal">Дневник</string>
+    <string name="tab_profile">Профиль</string>
+    <string name="journal_hint">Заметки и самочувствие по дням. Сохраняется автоматически.</string>
+    <string name="journal_note_label">Заметка дня</string>
+    <string name="journal_note_hint">Как прошёл день, мысли, планы…</string>
+    <string name="journal_metrics_title">Как прошёл день?</string>
+    <string name="journal_saved">Сохранено</string>
+    <string name="metric_mood">Настроение</string>
+    <string name="metric_productivity">Продуктивность</string>
+    <string name="metric_self">Довольство собой</string>
+    <string name="metric_energy">Энергия и сон</string>
+    <string name="profile_name_label">Имя</string>
+    <string name="profile_name_hint">Как к вам обращаться</string>
+    <string name="profile_week_title">Средние за 7 дней</string>
+    <string name="profile_month_title">Средние за 30 дней</string>
+    <string name="profile_entries_count">Заполнено дней</string>
+</resources>
